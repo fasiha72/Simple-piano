@@ -7,14 +7,14 @@ let  key6 = document.getElementById('key6');
 let  key7 = document.getElementById('key7');
 let  key8 = document.getElementById('key8');
 
-let sound1 = new Audio("./music/sound1.mp3");
-let sound2 = new Audio("./music/sound2.mp3");
-let sound3 = new Audio("./music/sound3.mp3");
-let sound4 = new Audio("./music/sound4.mp3");
-let sound5 = new Audio("./music/sound5.mp3");
-let sound6 = new Audio("./music/sound6.mp3");
-let sound7 = new Audio("./music/sound7.mp3");
-let sound8 = new Audio("./music/sound8.mp3");
+let sound1 = new Audio("./Music/sound1.mp3");
+let sound2 = new Audio("./Music/sound2.mp3");
+let sound3 = new Audio("./Music/sound3.mp3");
+let sound4 = new Audio("./Music/sound4.mp3");
+let sound5 = new Audio("./Music/sound5.mp3");
+let sound6 = new Audio("./Music/sound6.mp3");
+let sound7 = new Audio("./Music/sound7.mp3");
+let sound8 = new Audio("./Music/sound8.mp3");
 
 key1.addEventListener("click" , ()=>{
      sound1.currentTime = 0;
